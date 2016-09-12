@@ -1,1 +1,1 @@
-bla
+![The happy Pirate Domain Model](https://github.com/Fredriko83/1dv607/blob/master/workshop1/workshop1Grade2BeforePeerReview.png)

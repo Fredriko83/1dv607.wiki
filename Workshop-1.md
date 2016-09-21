@@ -7,5 +7,9 @@
 
 ##Changes
 After giving and receiving feedback I realised I might have gone overboard with fee classes. Now I only have one class for fees instead of three. 
+
 I also changed som association names (boat - reservation - berth).  
-I also changed it so that the secretary inherits from member instead of member and secretary both inherit from user. Thought that it would be be clearer that the secretary is just a special type of member. (Guess this is a assumption because they could have a secretary that isn't a member and in that case it would be better if secretary inherits from user instead of member)
+
+Changed it so that the secretary inherits from member instead of member and secretary both inherit from user. Thought that it would be be clearer that the secretary is just a special type of member. (Guess this is a assumption because they could have a secretary that isn't a member and in that case it would be better if secretary inherits from user instead of member)  
+  
+[Peer Review from Peter Danielsson & Michael Johansson](https://github.com/Fredriko83/1dv607/blob/master/workshop1/Fredrik_Olsson_peer_review.pdf)

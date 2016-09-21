@@ -3,7 +3,7 @@
 (https://github.com/Fredriko83/1dv607/blob/master/workshop1/workshop1Grade2BeforePeerReview.png)
 
 # Final Submission
-![The happy Pirate Domain Model final submission](https://github.com/Fredriko83/1dv607/blob/master/workshop1/the%20happy%20pirate%20grade%202%20final.png)
+![The happy Pirate Domain Model final submission](https://github.com/Fredriko83/1dv607/blob/master/workshop1/workshop1Grade2Final.png)
 
 ##Changes
 After giving and receiving feedback I realised I might have gone overboard with fee classes. Now I only have one class for fees instead of three. 

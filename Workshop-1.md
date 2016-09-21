@@ -16,5 +16,5 @@ Changed it so that the secretary inherits from member instead of member and secr
 [Peer Review from Peter Danielsson & Michael Johansson](https://github.com/Fredriko83/1dv607/blob/master/workshop1/Fredrik_Olsson_peer_review.pdf)
 
 ##Sent Peer Review:
-[20nb222gp](https://github.com/Fredriko83/1dv607/blob/master/workshop1/Peer%20Review%20Workshop%201%20folep02%20reviews%20nb222gp.docx)
+[20nb222gp](https://github.com/Fredriko83/1dv607/blob/master/workshop1/Peer%20Review%20Workshop%201%20folep02%20reviews%20nb222gp.docx)  
 [pa222ku](https://github.com/Fredriko83/1dv607/blob/master/workshop1/Peer%20Review%20Workshop%201%20folep02%20reviews%20pa222ku.docx)
